@@ -1,5 +1,5 @@
 <?php
-$connection = mysqli_connect("localhost", "root", "", "student_demo");
+$connection = mysqli_connect("localhost", "root", "", "employee");
 
 if (!$connection) {
     die("Database connection failed");

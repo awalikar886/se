@@ -1,11 +1,11 @@
 <?php
 require "db.php";
-$result = mysqli_query($connection, "SELECT * FROM students");
+$result = mysqli_query($connection, "SELECT * FROM employee");
 ?>
 
 <html>
 <head>
-    <title>Student Portal</title>
+    <title>employee Portal</title>
    <link href="bootstrap/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
 
@@ -15,8 +15,8 @@ $result = mysqli_query($connection, "SELECT * FROM students");
 
 <nav class="navbar navbar-dark bg-dark">
     <div class="container">
-        <span class="navbar-brand">Student Portal</span>
-        <a href="add_student.php" class="btn btn-success">Add Student</a>
+        <span class="navbar-brand">employee Portal</span>
+        <a href="add_employee.php" class="btn btn-success">Add employee</a>
     </div>
 </nav>
 
@@ -38,7 +38,7 @@ $result = mysqli_query($connection, "SELECT * FROM students");
 
                     
                         <p class="card-text text-muted">
-                            SRN: <?php echo $row['srn']; ?>
+                            id: <?php echo $row['id']; ?>
                         </p>
 
                     </div>

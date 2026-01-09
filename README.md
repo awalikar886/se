@@ -1,4 +1,4 @@
-\# Student Management System (PHP + MySQL)
+\# employee Management System (PHP + MySQL)
 
 
 
@@ -20,9 +20,9 @@
 
 2\. Copy folder to `wamp64/www`
 
-3\. Import database from `database/student\_db.sql` in phpmyadmin
+3\. Import database from `database/employee\_db.sql` in phpmyadmin
 
 4\. Open browser and run:
 
-   http://localhost/student\_demo/index.php
+   http://localhost/employee/index.php
 
